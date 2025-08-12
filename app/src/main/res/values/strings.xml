@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TasteBuds</string>
+    <string name="pop_res">Popular Reciepe</string>
+    <string name="header">Tastebuds</string>
+</resources>

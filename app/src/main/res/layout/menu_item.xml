@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="10dp"
+    android:layout_marginTop="15dp"
+    android:layout_marginHorizontal="20dp"
+    android:layout_marginBottom="15dp"
+    app:strokeWidth="0dp"
+    app:strokeColor="@android:color/transparent"
+    app:cardBackgroundColor="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="25dp">
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:background="@drawable/curve_bg_20dp"
+            android:clipToOutline="true">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/mealImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/pizza" />
+
+            <FrameLayout
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_margin="8dp"
+                android:layout_gravity="end|top"
+                android:background="@drawable/curve_rect_bg_8dp"
+                android:padding="6dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/favIcon"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/like"
+                    android:background="@null" />
+            </FrameLayout>
+
+
+        </FrameLayout>
+
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/mealTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Healthy Taco Salad with fresh vegetable"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/maastricht_blue"
+            android:fontFamily="@font/poppinsbold"
+            android:layout_marginTop="15dp" />
+
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/mealDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This Healthy Taco Salad is the universal delight of taco night"
+            android:textSize="14sp"
+            android:textColor="@color/ash_grey"
+            android:layout_marginTop="8dp" />
+
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/viewMore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View More"
+            android:textColor="#2196F3"
+            android:textStyle="bold"
+            android:layout_marginTop="2dp" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ingredients"
+            android:fontFamily="@font/poppinsbold"
+            android:textColor="@color/maastricht_blue"
+            android:textSize="13sp"
+            android:layout_marginTop="10dp" />
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/ingredientsRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:overScrollMode="never"
+            android:scrollbars="none"
+            tools:listitem="@layout/reciepe_layout"/>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

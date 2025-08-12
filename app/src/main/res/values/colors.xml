@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="maastricht_blue">#00172D</color>
+    <color name="ash_grey">#A9A9A9</color>
+    <color name="splash_background">#9fbbc6</color>       <!-- White background -->
+    <color name="splash_icon_background">#c1e8ff</color>  <!-- White icon background or transparent -->
+
+</resources>
